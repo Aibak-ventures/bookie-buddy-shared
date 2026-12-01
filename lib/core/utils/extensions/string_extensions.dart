@@ -257,3 +257,14 @@ extension StringFilePathX on String {
     return parts[0];
   }
 }
+
+extension StringDocumentCodeX on String {
+  static final _leadingZeros = RegExp(r'(^|\D)0+(?=\d)');
+
+  /// Drops zero-padding from every number in a document code, keeping one
+  /// digit when the number is all zeros.
+  ///
+  /// e.g. 'BK000123' -> 'BK123', '000045' -> '45', 'SL-0000' -> 'SL-0'
+  String stripLeadingZeros() =>
+      replaceAllMapped(_leadingZeros, (m) => m.group(1)!);
+}
