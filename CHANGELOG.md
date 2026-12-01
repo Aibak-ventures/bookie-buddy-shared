@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.2.0 — strip leading zeros
+
+- `StringDocumentCodeX.stripLeadingZeros()` drops zero-padding from numbers in
+  document codes (`BK000123` -> `BK123`), keeping a single `0` when the number
+  is all zeros.
+
 ## 3.1.0 — washing delivery status
 
 - `DeliveryStatus.washing`, between `delivered` and `returned`. Available only
