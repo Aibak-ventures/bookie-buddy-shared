@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.0 — additional charge request entity
+
+- `AdditionalChargeRequestEntity` (`id`, required `name` and `amount`) for
+  additional charges sent in create/update requests, next to
+  `AdditionalChargesEntity`.
+
 ## 3.2.0 — strip leading zeros
 
 - `StringDocumentCodeX.stripLeadingZeros()` drops zero-padding from numbers in
