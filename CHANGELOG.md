@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.3.0 — New field in additional charge request entity
+
+- add (int? accountId) field to `AdditionalChargeRequestEntity`.
+
 ## 3.3.0 — additional charge request entity
 
 - `AdditionalChargeRequestEntity` (`id`, required `name` and `amount`) for
