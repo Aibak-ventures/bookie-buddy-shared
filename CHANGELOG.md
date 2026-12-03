@@ -1,6 +1,11 @@
 # Changelog
 
-## 3.3.0 — New field in additional charge request entity
+## 3.3.2 — Doc fix and add export in bookie_buddy_shared.dart
+
+- fix previous changelog version duplication.
+- add export for `AdditionalChargeRequestEntity` in bookie_buddy_shared.
+
+## 3.3.1 — New field in additional charge request entity
 
 - add (int? accountId) field to `AdditionalChargeRequestEntity`.
 
