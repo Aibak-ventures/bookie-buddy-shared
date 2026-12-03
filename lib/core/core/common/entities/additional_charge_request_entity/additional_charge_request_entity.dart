@@ -13,5 +13,6 @@ abstract class AdditionalChargeRequestEntity
     int? id,
     required String name,
     required int amount,
+    int? accountId,
   }) = _AdditionalChargeRequestEntity;
 }
