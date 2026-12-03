@@ -40,6 +40,7 @@ export 'core/features/service/domain/entities/service_entity/service_entity.dart
 
 // Cross-feature entities/enums the above depend on
 export 'core/core/common/entities/additional_charges_entity/additional_charges_entity.dart';
+export 'core/core/common/entities/additional_charge_request_entity/additional_charge_request_entity.dart';
 export 'core/core/common/helpers/shop_field_helper.dart';
 export 'core/core/common/entities/applied_tax_entity/applied_tax_entity.dart';
 export 'core/core/common/entities/document_details_entity/document_details_entity.dart';
