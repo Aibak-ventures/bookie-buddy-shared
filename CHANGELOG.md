@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.4.0 — shop entity
+
+- `ShopEntity`, moved from the mobile and web apps, with a `displayAddress`
+  getter (`place` when set, otherwise `address`).
+
 ## 3.3.3 — Add displayAddress getter in UserShopEntity
 
 - added new displayAddress getter in UserShopEntity.
