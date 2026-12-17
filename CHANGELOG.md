@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.3.3 — Add displayAddress getter in UserShopEntity
+
+- added new displayAddress getter in UserShopEntity.
+
 ## 3.3.2 — Doc fix and add export in bookie_buddy_shared.dart
 
 - fix previous changelog version duplication.
