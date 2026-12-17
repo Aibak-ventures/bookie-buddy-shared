@@ -29,6 +29,10 @@ abstract class UserShopEntity with _$UserShopEntity {
 }
 
 extension UserShopEntityX on UserShopEntity {
+  String get displayAddress {
+    return place != null && place!.trim().isNotEmpty ? place!.trim() : address;
+  }
+
   String get fullAddress {
     final parts = <String>[
       address,
