@@ -44,6 +44,7 @@ export 'core/core/common/entities/additional_charge_request_entity/additional_ch
 export 'core/core/common/helpers/shop_field_helper.dart';
 export 'core/core/common/entities/applied_tax_entity/applied_tax_entity.dart';
 export 'core/core/common/entities/document_details_entity/document_details_entity.dart';
+export 'core/core/common/entities/shop_entity/shop_entity.dart';
 export 'core/core/common/entities/snack_bar_message/snack_bar_message.dart';
 export 'core/core/common/entities/tax_configuration_entity/tax_configuration_entity.dart';
 export 'core/core/common/entities/tax_summary_entity/tax_summary_entity.dart';
