@@ -110,16 +110,23 @@ class BookingReceiptCanvasBuilder {
     BookingDetailsEntity booking,
     MainServiceType? bookingMainServiceType,
   ) {
+    final client = booking.client;
     canvas
       ..divider()
       ..row([
         ReceiptColumn('${bookingMainServiceType.clientNameType}:'),
-        ReceiptColumn(booking.client.name, align: TextAlign.right),
+        ReceiptColumn(client.name, align: TextAlign.right),
       ])
       ..row([
         const ReceiptColumn('Phone:'),
-        ReceiptColumn(booking.client.phone1, align: TextAlign.right),
+        ReceiptColumn(client.phone1, align: TextAlign.right),
       ]);
+    if (client.gstNumber case final gstNumber? when gstNumber.trim().isNotEmpty) {
+      canvas.row([
+        const ReceiptColumn('GSTIN:'),
+        ReceiptColumn(gstNumber, align: TextAlign.right),
+      ]);
+    }
   }
 
   Future<void> _buildItems(
