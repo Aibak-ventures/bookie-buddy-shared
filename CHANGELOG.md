@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.6.0 — client GSTIN on booking receipt
+
+- booking receipts now print a `GSTIN:` row below the client's phone number
+  when `ClientEntity.gstNumber` is set; receipts for clients without one are
+  unchanged.
+
 ## 3.5.0 — add gstNumber to client models
 
 - add `gstNumber` field to `ClientEntity` and `ClientRequestEntity` for tax identification
