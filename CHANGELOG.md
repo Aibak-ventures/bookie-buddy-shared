@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.5.0 — add gstNumber to client models
+
+- add `gstNumber` field to `ClientEntity` and `ClientRequestEntity` for tax identification
+
 ## 3.4.0 — shop entity
 
 - `ShopEntity`, moved from the mobile and web apps, with a `displayAddress`
