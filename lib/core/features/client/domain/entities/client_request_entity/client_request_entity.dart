@@ -10,5 +10,6 @@ abstract class ClientRequestEntity with _$ClientRequestEntity {
     // Always E.164-formatted — see ClientEntity.phone1 for context.
     String? phone1,
     String? phone2,
+    String? gstNumber,
   }) = _ClientRequestEntity;
 }

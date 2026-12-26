@@ -15,5 +15,6 @@ abstract class ClientEntity with _$ClientEntity {
     // model maps straight into this field, no separate field needed here.
     required String phone1,
     String? phone2,
+    String? gstNumber,
   }) = _ClientEntity;
 }
