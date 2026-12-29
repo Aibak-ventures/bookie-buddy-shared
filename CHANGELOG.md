@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.7.0 — security deposit status rules
+
+- `BookingDetailsSecurityStatus` on `BookingDetailsEntity`, moved from the
+  mobile app: `securityDepositAmount`, `canChangeSecurityPaidStatus`,
+  `isSecurityPaidLocked` (paid deposits with a refund or deduction can't be
+  marked unpaid) and `shouldRemindSecurityFor(newStatus)`.
+
 ## 3.6.0 — client GSTIN on booking receipt
 
 - booking receipts now print a `GSTIN:` row below the client's phone number

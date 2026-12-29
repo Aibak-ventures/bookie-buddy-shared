@@ -18,6 +18,7 @@ export 'core/features/thermal_printer/domain/print_ticket_builder.dart';
 // repository interfaces / usecases not ported — see
 // docs/shared-packages-plan.md in the mobile repo.
 export 'core/features/booking/domain/entities/booking_details_entity/booking_details_entity.dart';
+export 'core/features/booking/domain/entities/booking_details_entity/booking_details_security_status.dart';
 export 'core/features/booking/domain/entities/booking_other_details_entity/booking_other_details_entity.dart';
 export 'core/features/booking/domain/entities/booking_other_details_entity/room_guests_entity.dart';
 export 'core/features/booking/domain/entities/booking_other_details_entity/room_meal_type_enum.dart';
